@@ -17,3 +17,5 @@ Samba
 [Obligatory Install Tutorial For RPi and OpenHAB](http://www.element14.com/community/community/design-challenges/forget-me-not/blog/2014/08/05/ip-post-4-obligatory-install-tutorial-for-rpi-and-openhab)
 
 [OpenHAB on Raspberry Pi](http://www.instructables.com/id/OpenHAB-on-Raspberry-Pi/all/?lang=de)
+
+[\"Forget Me Not\" with openHAB and EnOcean](http://kaikreuzer.blogspot.de/2014/08/forget-me-not-with-openhab-and-enocean.html?view=flipcard)
